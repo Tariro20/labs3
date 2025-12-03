@@ -1,0 +1,9 @@
+h1{color:red;font-size:20px;text-align: center;background-color:#000000;}
+h2{color:rgb(255,255,255);font-weight:bold;text-decoration:underline;background-color:hsl(136,82%,46%);font-size:20px;}
+h3{background-color:yellow;font-style: italic;line-height: 1.35;word-spacing: .75em;}
+p{color:hsl(325,72%,34%);font-variant: small-caps;text-transform: lowercase;text-shadow: 1px 1px 1px #000}
+ul{background-color:hsl(0,94%,65%);letter-spacing: 0.0625em}
+ol{color:lightgrey;letter-spacing:0.0625em;background-color:hsl(0,0%,100%);}
+body{background-color:hsla(117, 44%, 63%, 0.3);}
+
+
